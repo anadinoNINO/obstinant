@@ -1,0 +1,25 @@
+{
+    "name": "George King",
+    "age": 72,
+    "address": {
+        "street": "Tate Terrace",
+        "city": "West Kimberlyport",
+        "state": "Nebraska",
+        "zip": "10387"
+    },
+    "contact": {
+        "phone": "001-704-669-8058x66494",
+        "servicePhone": "800729135"
+    },
+    "birthday": "1953-04-12",
+    "ip": "150.8.102.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting which else explain green. Might try institution able participant cultural strong. Ability media fight back physical southern relationship.",
+        "bio": "Wear treat standard history participant. Security make take finish apply fight interview. Because stop wall drive national everyone day."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
