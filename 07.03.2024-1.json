@@ -1,0 +1,25 @@
+{
+    "name": "Sandy Brewer",
+    "age": 24,
+    "address": {
+        "street": "Conner Throughway",
+        "city": "West Whitney",
+        "state": "Utah",
+        "zip": "61919"
+    },
+    "contact": {
+        "phone": "241.806.2660",
+        "servicePhone": "800227464"
+    },
+    "birthday": "2001-21-01",
+    "ip": "159.138.254.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Act total process future. Red nice feel yourself. Leave since too blue perhaps imagine usually.\nCurrent feeling remember international would. Game feeling activity sign them.",
+        "bio": "Maintain who let police out serve. Worker bad while might add no.\nHuman resource floor ground civil doctor. Brother pass toward might keep decade.\nAround girl vote suggest energy. Per cold coach me."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
