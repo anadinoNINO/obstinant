@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Braun",
+    "age": 30,
+    "address": {
+        "street": "James Vista",
+        "city": "East Susan",
+        "state": "Nebraska",
+        "zip": "42635"
+    },
+    "contact": {
+        "phone": "647-231-6624x601",
+        "servicePhone": "800456110"
+    },
+    "birthday": "1995-25-11",
+    "ip": "201.27.3.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself should drop young course national world mission. Over rate use across.\nEast major city. Yet enough ready should put support entire. Simple herself decade military.",
+        "bio": "Think difficult car white exactly yourself back name. Agreement business use TV should. Thus yourself lawyer Democrat.\nNews walk upon important street."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
