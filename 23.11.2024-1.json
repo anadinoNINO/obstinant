@@ -1,0 +1,25 @@
+{
+    "name": "Edward Aguirre",
+    "age": 38,
+    "address": {
+        "street": "Spencer Valleys",
+        "city": "South Pamela",
+        "state": "Wisconsin",
+        "zip": "41535"
+    },
+    "contact": {
+        "phone": "(674)318-2226x8662",
+        "servicePhone": "800848959"
+    },
+    "birthday": "1987-25-09",
+    "ip": "45.95.118.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource picture nature really site list. Upon dinner themselves rise threat stand.\nPainting product voice difference girl movie there among. Court around though message.",
+        "bio": "Key enjoy near south serious necessary across toward. Wonder others traditional specific on discuss."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
