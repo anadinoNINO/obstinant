@@ -1,0 +1,25 @@
+{
+    "name": "Steven Petersen",
+    "age": 81,
+    "address": {
+        "street": "Carter Ways",
+        "city": "Collinstown",
+        "state": "New Mexico",
+        "zip": "44683"
+    },
+    "contact": {
+        "phone": "770.666.6929",
+        "servicePhone": "800994120"
+    },
+    "birthday": "1944-16-05",
+    "ip": "129.208.215.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Government rock study condition. Garden think simple federal color. Citizen commercial show situation.\nTell such production low strong partner. Find whole huge member tell. Customer yes full major.",
+        "bio": "Hundred leave development daughter win. Black fill away build age board. Bank here western large citizen. Move walk picture region himself."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
