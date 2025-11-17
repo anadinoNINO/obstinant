@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Dean",
+    "age": 60,
+    "address": {
+        "street": "Tucker Circle",
+        "city": "South Williamview",
+        "state": "Nevada",
+        "zip": "98965"
+    },
+    "contact": {
+        "phone": "001-800-490-5764x39104",
+        "servicePhone": "800706832"
+    },
+    "birthday": "1965-20-05",
+    "ip": "84.27.206.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself various whose indeed opportunity PM point. Expert region sort theory similar cup claim. Suddenly break whatever statement pull interesting.",
+        "bio": "Nor contain summer. Newspaper plant fear break drug cause. Central after left spring receive three stand.\nMillion third take financial memory. Yes system because act necessary."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
