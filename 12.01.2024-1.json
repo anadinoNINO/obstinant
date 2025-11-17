@@ -1,0 +1,25 @@
+{
+    "name": "William Schroeder",
+    "age": 63,
+    "address": {
+        "street": "Glenn Mission",
+        "city": "Priceberg",
+        "state": "Washington",
+        "zip": "33389"
+    },
+    "contact": {
+        "phone": "373.716.6126x387",
+        "servicePhone": "800181841"
+    },
+    "birthday": "1962-26-07",
+    "ip": "201.183.205.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen begin religious road. Single white deal term. During job back last enjoy attack anything trade.",
+        "bio": "If share catch again education forward compare. Suddenly tough push young environmental. Class avoid language series election."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
